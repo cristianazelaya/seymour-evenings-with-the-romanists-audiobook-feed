@@ -1,0 +1,332 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Seymour: Evenings with the Romanists (1856)</title>
+  <link>https://cristianazelaya.github.io/seymour-evenings-with-the-romanists-audiobook-feed/feed.xml</link>
+  <atom:link href="https://cristianazelaya.github.io/seymour-evenings-with-the-romanists-audiobook-feed/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>M. Hobart Seymour, Evenings with the Romanists, with an Introductory Chapter on the Moral Results of the Romish System (New York: Robert Carter &amp; Brothers, 1856), with an Introductory Notice by Stephen H. Tyng. Complete audiobook, one chapter per episode, read by Ryan (synthetic voice) for Recovered Pages. Public domain text. Private feed.</description>
+  <language>en-gb</language>
+  <copyright>Public domain text (1856)</copyright>
+  <lastBuildDate>Fri, 18 Dec 2026 03:19:03 +0000</lastBuildDate>
+  <itunes:author>M. Hobart Seymour</itunes:author>
+  <itunes:summary>M. Hobart Seymour, Evenings with the Romanists, with an Introductory Chapter on the Moral Results of the Romish System (New York: Robert Carter &amp; Brothers, 1856), with an Introductory Notice by Stephen H. Tyng. Complete audiobook, one chapter per episode, read by Ryan (synthetic voice) for Recovered Pages. Public domain text. Private feed.</itunes:summary>
+  <itunes:type>serial</itunes:type>
+  <itunes:image href="https://cristianazelaya.github.io/seymour-evenings-with-the-romanists-audiobook-feed/cover-2400.jpg"/>
+  <image><url>https://cristianazelaya.github.io/seymour-evenings-with-the-romanists-audiobook-feed/cover-2400.jpg</url><title>Seymour: Evenings with the Romanists (1856)</title><link>https://cristianazelaya.github.io/seymour-evenings-with-the-romanists-audiobook-feed/feed.xml</link></image>
+  <itunes:category text="Religion &amp; Spirituality"><itunes:category text="Christianity"/></itunes:category>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:block>yes</itunes:block>
+  <item>
+    <title>00. Title</title>
+    <description>Title</description>
+    <itunes:summary>Title</itunes:summary>
+    <enclosure url="https://cristianazelaya.github.io/seymour-evenings-with-the-romanists-audiobook-feed/00-title.mp3" length="411084" type="audio/mpeg"/>
+    <guid isPermaLink="false">2e2a4e47-de14-5e9d-8692-7270b8e46bec</guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    <itunes:duration>0:00:31</itunes:duration>
+    <itunes:episode>0</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>01. Introductory Notice</title>
+    <description>Introductory Notice</description>
+    <itunes:summary>Introductory Notice</itunes:summary>
+    <enclosure url="https://cristianazelaya.github.io/seymour-evenings-with-the-romanists-audiobook-feed/01-introductory-notice.mp3" length="2348762" type="audio/mpeg"/>
+    <guid isPermaLink="false">06862ea1-9a53-593d-9db8-1032ab8deeb2</guid>
+    <pubDate>Thu, 17 Dec 2026 01:00:00 +0000</pubDate>
+    <itunes:duration>0:04:33</itunes:duration>
+    <itunes:episode>1</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>02. The Moral Results of the Romish System</title>
+    <description>The Moral Results of the Romish System</description>
+    <itunes:summary>The Moral Results of the Romish System</itunes:summary>
+    <enclosure url="https://cristianazelaya.github.io/seymour-evenings-with-the-romanists-audiobook-feed/02-the-moral-results-of-the-romish-system.mp3" length="40608237" type="audio/mpeg"/>
+    <guid isPermaLink="false">c771e596-9ec9-5379-941f-f86e8a61143d</guid>
+    <pubDate>Thu, 17 Dec 2026 02:00:00 +0000</pubDate>
+    <itunes:duration>1:24:15</itunes:duration>
+    <itunes:episode>2</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>03. The Reading of the Holy Scriptures</title>
+    <description>The Reading of the Holy Scriptures</description>
+    <itunes:summary>The Reading of the Holy Scriptures</itunes:summary>
+    <enclosure url="https://cristianazelaya.github.io/seymour-evenings-with-the-romanists-audiobook-feed/03-the-reading-of-the-holy-scriptures.mp3" length="29532329" type="audio/mpeg"/>
+    <guid isPermaLink="false">a4e92aec-7ab4-53fb-b07b-cd2660e38511</guid>
+    <pubDate>Thu, 17 Dec 2026 03:00:00 +0000</pubDate>
+    <itunes:duration>1:01:11</itunes:duration>
+    <itunes:episode>3</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>04. The Unity of the Church</title>
+    <description>The Unity of the Church</description>
+    <itunes:summary>The Unity of the Church</itunes:summary>
+    <enclosure url="https://cristianazelaya.github.io/seymour-evenings-with-the-romanists-audiobook-feed/04-the-unity-of-the-church.mp3" length="21106398" type="audio/mpeg"/>
+    <guid isPermaLink="false">f7b80660-7ea4-5498-ba0c-ca5038d0b673</guid>
+    <pubDate>Thu, 17 Dec 2026 04:00:00 +0000</pubDate>
+    <itunes:duration>0:43:38</itunes:duration>
+    <itunes:episode>4</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>05. The Holiness of the Church</title>
+    <description>The Holiness of the Church</description>
+    <itunes:summary>The Holiness of the Church</itunes:summary>
+    <enclosure url="https://cristianazelaya.github.io/seymour-evenings-with-the-romanists-audiobook-feed/05-the-holiness-of-the-church.mp3" length="13720737" type="audio/mpeg"/>
+    <guid isPermaLink="false">af96a745-5651-5ffc-bc1a-e4562541e2e9</guid>
+    <pubDate>Thu, 17 Dec 2026 05:00:00 +0000</pubDate>
+    <itunes:duration>0:28:14</itunes:duration>
+    <itunes:episode>5</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>06. The Catholicity of the Church</title>
+    <description>The Catholicity of the Church</description>
+    <itunes:summary>The Catholicity of the Church</itunes:summary>
+    <enclosure url="https://cristianazelaya.github.io/seymour-evenings-with-the-romanists-audiobook-feed/06-the-catholicity-of-the-church.mp3" length="11824356" type="audio/mpeg"/>
+    <guid isPermaLink="false">1e25e621-8cc0-5715-b22e-979f690802e9</guid>
+    <pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
+    <itunes:duration>0:24:17</itunes:duration>
+    <itunes:episode>6</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>07. Apostolicity of the Church</title>
+    <description>Apostolicity of the Church</description>
+    <itunes:summary>Apostolicity of the Church</itunes:summary>
+    <enclosure url="https://cristianazelaya.github.io/seymour-evenings-with-the-romanists-audiobook-feed/07-apostolicity-of-the-church.mp3" length="9833313" type="audio/mpeg"/>
+    <guid isPermaLink="false">137c953c-69a7-5479-aeab-912098e6e3b8</guid>
+    <pubDate>Thu, 17 Dec 2026 07:00:00 +0000</pubDate>
+    <itunes:duration>0:20:08</itunes:duration>
+    <itunes:episode>7</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>08. Confession and Absolution</title>
+    <description>Confession and Absolution</description>
+    <itunes:summary>Confession and Absolution</itunes:summary>
+    <enclosure url="https://cristianazelaya.github.io/seymour-evenings-with-the-romanists-audiobook-feed/08-confession-and-absolution.mp3" length="31779680" type="audio/mpeg"/>
+    <guid isPermaLink="false">4ebecd87-2463-50ea-a5a6-9e67f5d9a0cc</guid>
+    <pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+    <itunes:duration>1:05:52</itunes:duration>
+    <itunes:episode>8</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>09. The Use of an Unknown Language in Public Worship</title>
+    <description>The Use of an Unknown Language in Public Worship</description>
+    <itunes:summary>The Use of an Unknown Language in Public Worship</itunes:summary>
+    <enclosure url="https://cristianazelaya.github.io/seymour-evenings-with-the-romanists-audiobook-feed/09-the-use-of-an-unknown-language-in-public-worship.mp3" length="18908408" type="audio/mpeg"/>
+    <guid isPermaLink="false">93f0813f-ef6c-5a59-8097-c6f1d99f4d39</guid>
+    <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
+    <itunes:duration>0:39:03</itunes:duration>
+    <itunes:episode>9</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>10. Prayer to the Saints</title>
+    <description>Prayer to the Saints</description>
+    <itunes:summary>Prayer to the Saints</itunes:summary>
+    <enclosure url="https://cristianazelaya.github.io/seymour-evenings-with-the-romanists-audiobook-feed/10-prayer-to-the-saints.mp3" length="21113500" type="audio/mpeg"/>
+    <guid isPermaLink="false">0d92c1d5-e311-5a2b-894e-342d2cd4a0c9</guid>
+    <pubDate>Thu, 17 Dec 2026 10:00:00 +0000</pubDate>
+    <itunes:duration>0:43:38</itunes:duration>
+    <itunes:episode>10</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>11. Invocation of Saints</title>
+    <description>Invocation of Saints</description>
+    <itunes:summary>Invocation of Saints</itunes:summary>
+    <enclosure url="https://cristianazelaya.github.io/seymour-evenings-with-the-romanists-audiobook-feed/11-invocation-of-saints.mp3" length="19672732" type="audio/mpeg"/>
+    <guid isPermaLink="false">d1897b0b-2fc8-5455-9aeb-74a20392f371</guid>
+    <pubDate>Thu, 17 Dec 2026 11:00:00 +0000</pubDate>
+    <itunes:duration>0:40:38</itunes:duration>
+    <itunes:episode>11</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>12. The Worship of the Saints</title>
+    <description>The Worship of the Saints</description>
+    <itunes:summary>The Worship of the Saints</itunes:summary>
+    <enclosure url="https://cristianazelaya.github.io/seymour-evenings-with-the-romanists-audiobook-feed/12-the-worship-of-the-saints.mp3" length="18842529" type="audio/mpeg"/>
+    <guid isPermaLink="false">95455fd9-ac13-55d2-882a-0624ecfbe5f3</guid>
+    <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+    <itunes:duration>0:38:55</itunes:duration>
+    <itunes:episode>12</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>13. The Virgin Mary</title>
+    <description>The Virgin Mary</description>
+    <itunes:summary>The Virgin Mary</itunes:summary>
+    <enclosure url="https://cristianazelaya.github.io/seymour-evenings-with-the-romanists-audiobook-feed/13-the-virgin-mary.mp3" length="29557271" type="audio/mpeg"/>
+    <guid isPermaLink="false">43c38ac4-aaac-59e9-a673-abad8ddc82ee</guid>
+    <pubDate>Thu, 17 Dec 2026 13:00:00 +0000</pubDate>
+    <itunes:duration>1:01:14</itunes:duration>
+    <itunes:episode>13</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>14. The Christian Priesthood</title>
+    <description>The Christian Priesthood</description>
+    <itunes:summary>The Christian Priesthood</itunes:summary>
+    <enclosure url="https://cristianazelaya.github.io/seymour-evenings-with-the-romanists-audiobook-feed/14-the-christian-priesthood.mp3" length="13108832" type="audio/mpeg"/>
+    <guid isPermaLink="false">d84c7e4b-6198-5761-8ed8-a6f16ebc2c96</guid>
+    <pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
+    <itunes:duration>0:26:58</itunes:duration>
+    <itunes:episode>14</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>15. The Sacrifice of the Mass</title>
+    <description>The Sacrifice of the Mass</description>
+    <itunes:summary>The Sacrifice of the Mass</itunes:summary>
+    <enclosure url="https://cristianazelaya.github.io/seymour-evenings-with-the-romanists-audiobook-feed/15-the-sacrifice-of-the-mass.mp3" length="20780385" type="audio/mpeg"/>
+    <guid isPermaLink="false">45b3957a-a4f5-5261-9fa3-2f6f1a29ae5c</guid>
+    <pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate>
+    <itunes:duration>0:42:57</itunes:duration>
+    <itunes:episode>15</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>16. The Sixth Chapter of St. John</title>
+    <description>The Sixth Chapter of St. John</description>
+    <itunes:summary>The Sixth Chapter of St. John</itunes:summary>
+    <enclosure url="https://cristianazelaya.github.io/seymour-evenings-with-the-romanists-audiobook-feed/16-the-sixth-chapter-of-st-john.mp3" length="15541477" type="audio/mpeg"/>
+    <guid isPermaLink="false">e3ae140a-509d-5d29-82ec-3ed98c8e8476</guid>
+    <pubDate>Thu, 17 Dec 2026 16:00:00 +0000</pubDate>
+    <itunes:duration>0:32:02</itunes:duration>
+    <itunes:episode>16</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>17. Transubstantiation, Part One</title>
+    <description>Transubstantiation, Part One</description>
+    <itunes:summary>Transubstantiation, Part One</itunes:summary>
+    <enclosure url="https://cristianazelaya.github.io/seymour-evenings-with-the-romanists-audiobook-feed/17-transubstantiation-1.mp3" length="15304740" type="audio/mpeg"/>
+    <guid isPermaLink="false">aa4ca5bb-8ec4-57f9-8770-3d4514803e20</guid>
+    <pubDate>Thu, 17 Dec 2026 17:00:00 +0000</pubDate>
+    <itunes:duration>0:31:32</itunes:duration>
+    <itunes:episode>17</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>18. Transubstantiation, Part Two</title>
+    <description>Transubstantiation, Part Two</description>
+    <itunes:summary>Transubstantiation, Part Two</itunes:summary>
+    <enclosure url="https://cristianazelaya.github.io/seymour-evenings-with-the-romanists-audiobook-feed/18-transubstantiation-2.mp3" length="17565156" type="audio/mpeg"/>
+    <guid isPermaLink="false">ab63ee9a-b534-5719-b84c-19ee2c928cbf</guid>
+    <pubDate>Thu, 17 Dec 2026 18:00:00 +0000</pubDate>
+    <itunes:duration>0:36:15</itunes:duration>
+    <itunes:episode>18</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>19. Transubstantiation, Part Three</title>
+    <description>Transubstantiation, Part Three</description>
+    <itunes:summary>Transubstantiation, Part Three</itunes:summary>
+    <enclosure url="https://cristianazelaya.github.io/seymour-evenings-with-the-romanists-audiobook-feed/19-transubstantiation-3.mp3" length="11416358" type="audio/mpeg"/>
+    <guid isPermaLink="false">102f54c4-3b09-516a-bb5d-0baab2cd9f52</guid>
+    <pubDate>Thu, 17 Dec 2026 19:00:00 +0000</pubDate>
+    <itunes:duration>0:23:26</itunes:duration>
+    <itunes:episode>19</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>20. Half-Communion</title>
+    <description>Half-Communion</description>
+    <itunes:summary>Half-Communion</itunes:summary>
+    <enclosure url="https://cristianazelaya.github.io/seymour-evenings-with-the-romanists-audiobook-feed/20-half-communion.mp3" length="17076694" type="audio/mpeg"/>
+    <guid isPermaLink="false">0e8467b2-5316-563d-a50a-a2e3a687ac6b</guid>
+    <pubDate>Thu, 17 Dec 2026 20:00:00 +0000</pubDate>
+    <itunes:duration>0:35:14</itunes:duration>
+    <itunes:episode>20</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>21. Purgatory, Part One</title>
+    <description>Purgatory, Part One</description>
+    <itunes:summary>Purgatory, Part One</itunes:summary>
+    <enclosure url="https://cristianazelaya.github.io/seymour-evenings-with-the-romanists-audiobook-feed/21-purgatory-1.mp3" length="13963419" type="audio/mpeg"/>
+    <guid isPermaLink="false">f6698a3a-adb9-5460-9a16-319297b99c66</guid>
+    <pubDate>Thu, 17 Dec 2026 21:00:00 +0000</pubDate>
+    <itunes:duration>0:28:45</itunes:duration>
+    <itunes:episode>21</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>22. Purgatory, Part Two</title>
+    <description>Purgatory, Part Two</description>
+    <itunes:summary>Purgatory, Part Two</itunes:summary>
+    <enclosure url="https://cristianazelaya.github.io/seymour-evenings-with-the-romanists-audiobook-feed/22-purgatory-2.mp3" length="12661659" type="audio/mpeg"/>
+    <guid isPermaLink="false">2f1f432f-96d8-5bff-95e4-007d4639ef34</guid>
+    <pubDate>Thu, 17 Dec 2026 22:00:00 +0000</pubDate>
+    <itunes:duration>0:26:02</itunes:duration>
+    <itunes:episode>22</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>23. The Supremacy of the Church of Rome</title>
+    <description>The Supremacy of the Church of Rome</description>
+    <itunes:summary>The Supremacy of the Church of Rome</itunes:summary>
+    <enclosure url="https://cristianazelaya.github.io/seymour-evenings-with-the-romanists-audiobook-feed/23-the-supremacy-of-the-church-of-rome.mp3" length="24675883" type="audio/mpeg"/>
+    <guid isPermaLink="false">14326a72-6a94-519c-b3a0-23199301f86b</guid>
+    <pubDate>Thu, 17 Dec 2026 23:00:00 +0000</pubDate>
+    <itunes:duration>0:51:04</itunes:duration>
+    <itunes:episode>23</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>24. Infallibility of the Church</title>
+    <description>Infallibility of the Church</description>
+    <itunes:summary>Infallibility of the Church</itunes:summary>
+    <enclosure url="https://cristianazelaya.github.io/seymour-evenings-with-the-romanists-audiobook-feed/24-infallibility-of-the-church.mp3" length="29153699" type="audio/mpeg"/>
+    <guid isPermaLink="false">e4764f13-7250-527b-b2a1-5b3c3c7d0973</guid>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    <itunes:duration>1:00:23</itunes:duration>
+    <itunes:episode>24</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>25. Appendix: The Antiquity of the Church</title>
+    <description>Appendix: The Antiquity of the Church</description>
+    <itunes:summary>Appendix: The Antiquity of the Church</itunes:summary>
+    <enclosure url="https://cristianazelaya.github.io/seymour-evenings-with-the-romanists-audiobook-feed/25-the-antiquity-of-the-church.mp3" length="17906733" type="audio/mpeg"/>
+    <guid isPermaLink="false">f1bc5e54-0ae5-5229-9175-9c56b14efab8</guid>
+    <pubDate>Fri, 18 Dec 2026 01:00:00 +0000</pubDate>
+    <itunes:duration>0:36:58</itunes:duration>
+    <itunes:episode>25</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+</channel>
+</rss>
